@@ -25,7 +25,7 @@ I am a **Computer Science Sophomore at UW–Madison** with a deep interest in so
 
 * 🏸 I'm a big fan of **badminton**.
 * 👑 Part-time **Clash Royale** pro.
-* 📚 When I'm not coding, I'm often exploring **literature, art, and feminism**.
+* 📚 When I'm not coding, I'm often exploring **literature**
 
 ### 📫 How to reach me:
 
